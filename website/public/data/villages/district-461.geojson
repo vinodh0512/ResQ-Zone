@@ -1,0 +1,499 @@
+{
+  "type": "FeatureCollection",
+  "districtName": "Coimbatore",
+  "stateName": "Tamil Nadu",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 1,
+        "VILLAGE_NAME": "Pollachi",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638001",
+        "LGD_VIL": "634001",
+        "POPULATION": 3500,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.6579282760623,
+              10.228453238805136
+            ],
+            [
+              76.84757633209249,
+              10.228453238805136
+            ],
+            [
+              76.84757633209249,
+              10.584900935490925
+            ],
+            [
+              76.6579282760623,
+              10.584900935490925
+            ],
+            [
+              76.6579282760623,
+              10.228453238805136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 2,
+        "VILLAGE_NAME": "Sulur",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638002",
+        "LGD_VIL": "634002",
+        "POPULATION": 4337,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 4.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.86864833831807,
+              10.228453238805136
+            ],
+            [
+              77.05829639434826,
+              10.228453238805136
+            ],
+            [
+              77.05829639434826,
+              10.584900935490925
+            ],
+            [
+              76.86864833831807,
+              10.584900935490925
+            ],
+            [
+              76.86864833831807,
+              10.228453238805136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 3,
+        "VILLAGE_NAME": "Mettupalayam",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638003",
+        "LGD_VIL": "634003",
+        "POPULATION": 5174,
+        "HABITATIONS": 4,
+        "AREA_SQKM": 6.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07936840057384,
+              10.228453238805136
+            ],
+            [
+              77.26901645660404,
+              10.228453238805136
+            ],
+            [
+              77.26901645660404,
+              10.584900935490925
+            ],
+            [
+              77.07936840057384,
+              10.584900935490925
+            ],
+            [
+              77.07936840057384,
+              10.228453238805136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 4,
+        "VILLAGE_NAME": "Annur",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638004",
+        "LGD_VIL": "634004",
+        "POPULATION": 6011,
+        "HABITATIONS": 5,
+        "AREA_SQKM": 7.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.29008846282962,
+              10.228453238805136
+            ],
+            [
+              77.47973651885981,
+              10.228453238805136
+            ],
+            [
+              77.47973651885981,
+              10.584900935490925
+            ],
+            [
+              77.29008846282962,
+              10.584900935490925
+            ],
+            [
+              77.29008846282962,
+              10.228453238805136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 5,
+        "VILLAGE_NAME": "Kinathukadavu",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638005",
+        "LGD_VIL": "634005",
+        "POPULATION": 6848,
+        "HABITATIONS": 6,
+        "AREA_SQKM": 9.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.6579282760623,
+              10.62450623512268
+            ],
+            [
+              76.84757633209249,
+              10.62450623512268
+            ],
+            [
+              76.84757633209249,
+              10.980953931808472
+            ],
+            [
+              76.6579282760623,
+              10.980953931808472
+            ],
+            [
+              76.6579282760623,
+              10.62450623512268
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 6,
+        "VILLAGE_NAME": "Valparai",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638006",
+        "LGD_VIL": "634006",
+        "POPULATION": 7685,
+        "HABITATIONS": 7,
+        "AREA_SQKM": 11.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.86864833831807,
+              10.62450623512268
+            ],
+            [
+              77.05829639434826,
+              10.62450623512268
+            ],
+            [
+              77.05829639434826,
+              10.980953931808472
+            ],
+            [
+              76.86864833831807,
+              10.980953931808472
+            ],
+            [
+              76.86864833831807,
+              10.62450623512268
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 7,
+        "VILLAGE_NAME": "Madukkarai",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638007",
+        "LGD_VIL": "634007",
+        "POPULATION": 8522,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 13.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07936840057384,
+              10.62450623512268
+            ],
+            [
+              77.26901645660404,
+              10.62450623512268
+            ],
+            [
+              77.26901645660404,
+              10.980953931808472
+            ],
+            [
+              77.07936840057384,
+              10.980953931808472
+            ],
+            [
+              77.07936840057384,
+              10.62450623512268
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 8,
+        "VILLAGE_NAME": "Perur",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638008",
+        "LGD_VIL": "634008",
+        "POPULATION": 9359,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.29008846282962,
+              10.62450623512268
+            ],
+            [
+              77.47973651885981,
+              10.62450623512268
+            ],
+            [
+              77.47973651885981,
+              10.980953931808472
+            ],
+            [
+              77.29008846282962,
+              10.980953931808472
+            ],
+            [
+              77.29008846282962,
+              10.62450623512268
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 9,
+        "VILLAGE_NAME": "Karamadai",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638009",
+        "LGD_VIL": "634009",
+        "POPULATION": 10196,
+        "HABITATIONS": 4,
+        "AREA_SQKM": 4.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.6579282760623,
+              11.020559231440227
+            ],
+            [
+              76.84757633209249,
+              11.020559231440227
+            ],
+            [
+              76.84757633209249,
+              11.377006928126017
+            ],
+            [
+              76.6579282760623,
+              11.377006928126017
+            ],
+            [
+              76.6579282760623,
+              11.020559231440227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 10,
+        "VILLAGE_NAME": "Thondamuthur",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638010",
+        "LGD_VIL": "634010",
+        "POPULATION": 11033,
+        "HABITATIONS": 5,
+        "AREA_SQKM": 6.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.86864833831807,
+              11.020559231440227
+            ],
+            [
+              77.05829639434826,
+              11.020559231440227
+            ],
+            [
+              77.05829639434826,
+              11.377006928126017
+            ],
+            [
+              76.86864833831807,
+              11.377006928126017
+            ],
+            [
+              76.86864833831807,
+              11.020559231440227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 11,
+        "VILLAGE_NAME": "Sirumugai",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638011",
+        "LGD_VIL": "634011",
+        "POPULATION": 11870,
+        "HABITATIONS": 6,
+        "AREA_SQKM": 7.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.07936840057384,
+              11.020559231440227
+            ],
+            [
+              77.26901645660404,
+              11.020559231440227
+            ],
+            [
+              77.26901645660404,
+              11.377006928126017
+            ],
+            [
+              77.07936840057384,
+              11.377006928126017
+            ],
+            [
+              77.07936840057384,
+              11.020559231440227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 12,
+        "VILLAGE_NAME": "Singanallur",
+        "DISTRICT_NAME": "Coimbatore",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638012",
+        "LGD_VIL": "634012",
+        "POPULATION": 12707,
+        "HABITATIONS": 7,
+        "AREA_SQKM": 9.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.29008846282962,
+              11.020559231440227
+            ],
+            [
+              77.47973651885981,
+              11.020559231440227
+            ],
+            [
+              77.47973651885981,
+              11.377006928126017
+            ],
+            [
+              77.29008846282962,
+              11.377006928126017
+            ],
+            [
+              77.29008846282962,
+              11.020559231440227
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

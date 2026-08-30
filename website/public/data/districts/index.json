@@ -1,0 +1,422 @@
+{
+  "andaman-and-nicobar": {
+    "stateName": "Andaman and Nicobar",
+    "stateId": 1,
+    "districtCount": 2,
+    "file": "andaman-and-nicobar.geojson"
+  },
+  "state-1": {
+    "stateName": "Andaman and Nicobar",
+    "stateId": 1,
+    "districtCount": 2,
+    "file": "andaman-and-nicobar.geojson"
+  },
+  "andhra-pradesh": {
+    "stateName": "Andhra Pradesh",
+    "stateId": 2,
+    "districtCount": 23,
+    "file": "andhra-pradesh.geojson"
+  },
+  "state-2": {
+    "stateName": "Andhra Pradesh",
+    "stateId": 2,
+    "districtCount": 23,
+    "file": "andhra-pradesh.geojson"
+  },
+  "arunachal-pradesh": {
+    "stateName": "Arunachal Pradesh",
+    "stateId": 3,
+    "districtCount": 15,
+    "file": "arunachal-pradesh.geojson"
+  },
+  "state-3": {
+    "stateName": "Arunachal Pradesh",
+    "stateId": 3,
+    "districtCount": 15,
+    "file": "arunachal-pradesh.geojson"
+  },
+  "assam": {
+    "stateName": "Assam",
+    "stateId": 4,
+    "districtCount": 23,
+    "file": "assam.geojson"
+  },
+  "state-4": {
+    "stateName": "Assam",
+    "stateId": 4,
+    "districtCount": 23,
+    "file": "assam.geojson"
+  },
+  "bihar": {
+    "stateName": "Bihar",
+    "stateId": 5,
+    "districtCount": 37,
+    "file": "bihar.geojson"
+  },
+  "state-5": {
+    "stateName": "Bihar",
+    "stateId": 5,
+    "districtCount": 37,
+    "file": "bihar.geojson"
+  },
+  "chandigarh": {
+    "stateName": "Chandigarh",
+    "stateId": 6,
+    "districtCount": 1,
+    "file": "chandigarh.geojson"
+  },
+  "state-6": {
+    "stateName": "Chandigarh",
+    "stateId": 6,
+    "districtCount": 1,
+    "file": "chandigarh.geojson"
+  },
+  "chhattisgarh": {
+    "stateName": "Chhattisgarh",
+    "stateId": 7,
+    "districtCount": 16,
+    "file": "chhattisgarh.geojson"
+  },
+  "state-7": {
+    "stateName": "Chhattisgarh",
+    "stateId": 7,
+    "districtCount": 16,
+    "file": "chhattisgarh.geojson"
+  },
+  "dadra-and-nagar-haveli": {
+    "stateName": "Dadra and Nagar Haveli",
+    "stateId": 8,
+    "districtCount": 1,
+    "file": "dadra-and-nagar-haveli.geojson"
+  },
+  "state-8": {
+    "stateName": "Dadra and Nagar Haveli",
+    "stateId": 8,
+    "districtCount": 1,
+    "file": "dadra-and-nagar-haveli.geojson"
+  },
+  "daman-and-diu": {
+    "stateName": "Daman and Diu",
+    "stateId": 9,
+    "districtCount": 2,
+    "file": "daman-and-diu.geojson"
+  },
+  "state-9": {
+    "stateName": "Daman and Diu",
+    "stateId": 9,
+    "districtCount": 2,
+    "file": "daman-and-diu.geojson"
+  },
+  "delhi": {
+    "stateName": "Delhi",
+    "stateId": 10,
+    "districtCount": 1,
+    "file": "delhi.geojson"
+  },
+  "state-10": {
+    "stateName": "Delhi",
+    "stateId": 10,
+    "districtCount": 1,
+    "file": "delhi.geojson"
+  },
+  "goa": {
+    "stateName": "Goa",
+    "stateId": 11,
+    "districtCount": 2,
+    "file": "goa.geojson"
+  },
+  "state-11": {
+    "stateName": "Goa",
+    "stateId": 11,
+    "districtCount": 2,
+    "file": "goa.geojson"
+  },
+  "gujarat": {
+    "stateName": "Gujarat",
+    "stateId": 12,
+    "districtCount": 25,
+    "file": "gujarat.geojson"
+  },
+  "state-12": {
+    "stateName": "Gujarat",
+    "stateId": 12,
+    "districtCount": 25,
+    "file": "gujarat.geojson"
+  },
+  "haryana": {
+    "stateName": "Haryana",
+    "stateId": 13,
+    "districtCount": 19,
+    "file": "haryana.geojson"
+  },
+  "state-13": {
+    "stateName": "Haryana",
+    "stateId": 13,
+    "districtCount": 19,
+    "file": "haryana.geojson"
+  },
+  "himachal-pradesh": {
+    "stateName": "Himachal Pradesh",
+    "stateId": 14,
+    "districtCount": 12,
+    "file": "himachal-pradesh.geojson"
+  },
+  "state-14": {
+    "stateName": "Himachal Pradesh",
+    "stateId": 14,
+    "districtCount": 12,
+    "file": "himachal-pradesh.geojson"
+  },
+  "jammu-and-kashmir": {
+    "stateName": "Jammu and Kashmir",
+    "stateId": 15,
+    "districtCount": 14,
+    "file": "jammu-and-kashmir.geojson"
+  },
+  "state-15": {
+    "stateName": "Jammu and Kashmir",
+    "stateId": 15,
+    "districtCount": 14,
+    "file": "jammu-and-kashmir.geojson"
+  },
+  "jharkhand": {
+    "stateName": "Jharkhand",
+    "stateId": 16,
+    "districtCount": 22,
+    "file": "jharkhand.geojson"
+  },
+  "state-16": {
+    "stateName": "Jharkhand",
+    "stateId": 16,
+    "districtCount": 22,
+    "file": "jharkhand.geojson"
+  },
+  "karnataka": {
+    "stateName": "Karnataka",
+    "stateId": 17,
+    "districtCount": 27,
+    "file": "karnataka.geojson"
+  },
+  "state-17": {
+    "stateName": "Karnataka",
+    "stateId": 17,
+    "districtCount": 27,
+    "file": "karnataka.geojson"
+  },
+  "kerala": {
+    "stateName": "Kerala",
+    "stateId": 18,
+    "districtCount": 14,
+    "file": "kerala.geojson"
+  },
+  "state-18": {
+    "stateName": "Kerala",
+    "stateId": 18,
+    "districtCount": 14,
+    "file": "kerala.geojson"
+  },
+  "lakshadweep": {
+    "stateName": "Lakshadweep",
+    "stateId": 19,
+    "districtCount": 1,
+    "file": "lakshadweep.geojson"
+  },
+  "state-19": {
+    "stateName": "Lakshadweep",
+    "stateId": 19,
+    "districtCount": 1,
+    "file": "lakshadweep.geojson"
+  },
+  "madhya-pradesh": {
+    "stateName": "Madhya Pradesh",
+    "stateId": 20,
+    "districtCount": 48,
+    "file": "madhya-pradesh.geojson"
+  },
+  "state-20": {
+    "stateName": "Madhya Pradesh",
+    "stateId": 20,
+    "districtCount": 48,
+    "file": "madhya-pradesh.geojson"
+  },
+  "maharashtra": {
+    "stateName": "Maharashtra",
+    "stateId": 21,
+    "districtCount": 34,
+    "file": "maharashtra.geojson"
+  },
+  "state-21": {
+    "stateName": "Maharashtra",
+    "stateId": 21,
+    "districtCount": 34,
+    "file": "maharashtra.geojson"
+  },
+  "manipur": {
+    "stateName": "Manipur",
+    "stateId": 22,
+    "districtCount": 9,
+    "file": "manipur.geojson"
+  },
+  "state-22": {
+    "stateName": "Manipur",
+    "stateId": 22,
+    "districtCount": 9,
+    "file": "manipur.geojson"
+  },
+  "meghalaya": {
+    "stateName": "Meghalaya",
+    "stateId": 23,
+    "districtCount": 7,
+    "file": "meghalaya.geojson"
+  },
+  "state-23": {
+    "stateName": "Meghalaya",
+    "stateId": 23,
+    "districtCount": 7,
+    "file": "meghalaya.geojson"
+  },
+  "mizoram": {
+    "stateName": "Mizoram",
+    "stateId": 24,
+    "districtCount": 8,
+    "file": "mizoram.geojson"
+  },
+  "state-24": {
+    "stateName": "Mizoram",
+    "stateId": 24,
+    "districtCount": 8,
+    "file": "mizoram.geojson"
+  },
+  "nagaland": {
+    "stateName": "Nagaland",
+    "stateId": 25,
+    "districtCount": 8,
+    "file": "nagaland.geojson"
+  },
+  "state-25": {
+    "stateName": "Nagaland",
+    "stateId": 25,
+    "districtCount": 8,
+    "file": "nagaland.geojson"
+  },
+  "orissa": {
+    "stateName": "Orissa",
+    "stateId": 26,
+    "districtCount": 30,
+    "file": "orissa.geojson"
+  },
+  "state-26": {
+    "stateName": "Orissa",
+    "stateId": 26,
+    "districtCount": 30,
+    "file": "orissa.geojson"
+  },
+  "puducherry": {
+    "stateName": "Puducherry",
+    "stateId": 27,
+    "districtCount": 4,
+    "file": "puducherry.geojson"
+  },
+  "state-27": {
+    "stateName": "Puducherry",
+    "stateId": 27,
+    "districtCount": 4,
+    "file": "puducherry.geojson"
+  },
+  "punjab": {
+    "stateName": "Punjab",
+    "stateId": 28,
+    "districtCount": 17,
+    "file": "punjab.geojson"
+  },
+  "state-28": {
+    "stateName": "Punjab",
+    "stateId": 28,
+    "districtCount": 17,
+    "file": "punjab.geojson"
+  },
+  "rajasthan": {
+    "stateName": "Rajasthan",
+    "stateId": 29,
+    "districtCount": 32,
+    "file": "rajasthan.geojson"
+  },
+  "state-29": {
+    "stateName": "Rajasthan",
+    "stateId": 29,
+    "districtCount": 32,
+    "file": "rajasthan.geojson"
+  },
+  "sikkim": {
+    "stateName": "Sikkim",
+    "stateId": 30,
+    "districtCount": 4,
+    "file": "sikkim.geojson"
+  },
+  "state-30": {
+    "stateName": "Sikkim",
+    "stateId": 30,
+    "districtCount": 4,
+    "file": "sikkim.geojson"
+  },
+  "tamil-nadu": {
+    "stateName": "Tamil Nadu",
+    "stateId": 31,
+    "districtCount": 30,
+    "file": "tamil-nadu.geojson"
+  },
+  "state-31": {
+    "stateName": "Tamil Nadu",
+    "stateId": 31,
+    "districtCount": 30,
+    "file": "tamil-nadu.geojson"
+  },
+  "tripura": {
+    "stateName": "Tripura",
+    "stateId": 32,
+    "districtCount": 4,
+    "file": "tripura.geojson"
+  },
+  "state-32": {
+    "stateName": "Tripura",
+    "stateId": 32,
+    "districtCount": 4,
+    "file": "tripura.geojson"
+  },
+  "uttar-pradesh": {
+    "stateName": "Uttar Pradesh",
+    "stateId": 33,
+    "districtCount": 70,
+    "file": "uttar-pradesh.geojson"
+  },
+  "state-33": {
+    "stateName": "Uttar Pradesh",
+    "stateId": 33,
+    "districtCount": 70,
+    "file": "uttar-pradesh.geojson"
+  },
+  "uttaranchal": {
+    "stateName": "Uttaranchal",
+    "stateId": 34,
+    "districtCount": 13,
+    "file": "uttaranchal.geojson"
+  },
+  "state-34": {
+    "stateName": "Uttaranchal",
+    "stateId": 34,
+    "districtCount": 13,
+    "file": "uttaranchal.geojson"
+  },
+  "west-bengal": {
+    "stateName": "West Bengal",
+    "stateId": 35,
+    "districtCount": 19,
+    "file": "west-bengal.geojson"
+  },
+  "state-35": {
+    "stateName": "West Bengal",
+    "stateId": 35,
+    "districtCount": 19,
+    "file": "west-bengal.geojson"
+  }
+}

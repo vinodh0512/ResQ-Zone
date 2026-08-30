@@ -1,0 +1,827 @@
+{
+  "type": "FeatureCollection",
+  "districtName": "Chennai",
+  "stateName": "Tamil Nadu",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 1,
+        "VILLAGE_NAME": "Tondiarpet",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638001",
+        "LGD_VIL": "634001",
+        "POPULATION": 3500,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.17101043701177,
+              12.954034864902496
+            ],
+            [
+              80.19554840087895,
+              12.954034864902496
+            ],
+            [
+              80.19554840087895,
+              12.994994342327118
+            ],
+            [
+              80.17101043701177,
+              12.994994342327118
+            ],
+            [
+              80.17101043701177,
+              12.954034864902496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 2,
+        "VILLAGE_NAME": "Royapuram",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638002",
+        "LGD_VIL": "634002",
+        "POPULATION": 4337,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 4.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.19827484130863,
+              12.954034864902496
+            ],
+            [
+              80.22281280517582,
+              12.954034864902496
+            ],
+            [
+              80.22281280517582,
+              12.994994342327118
+            ],
+            [
+              80.19827484130863,
+              12.994994342327118
+            ],
+            [
+              80.19827484130863,
+              12.954034864902496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 3,
+        "VILLAGE_NAME": "Mylapore",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638003",
+        "LGD_VIL": "634003",
+        "POPULATION": 5174,
+        "HABITATIONS": 4,
+        "AREA_SQKM": 6.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.2255392456055,
+              12.954034864902496
+            ],
+            [
+              80.25007720947268,
+              12.954034864902496
+            ],
+            [
+              80.25007720947268,
+              12.994994342327118
+            ],
+            [
+              80.2255392456055,
+              12.994994342327118
+            ],
+            [
+              80.2255392456055,
+              12.954034864902496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 4,
+        "VILLAGE_NAME": "Egmore",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638004",
+        "LGD_VIL": "634004",
+        "POPULATION": 6011,
+        "HABITATIONS": 5,
+        "AREA_SQKM": 7.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.25280364990236,
+              12.954034864902496
+            ],
+            [
+              80.27734161376955,
+              12.954034864902496
+            ],
+            [
+              80.27734161376955,
+              12.994994342327118
+            ],
+            [
+              80.25280364990236,
+              12.994994342327118
+            ],
+            [
+              80.25280364990236,
+              12.954034864902496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 5,
+        "VILLAGE_NAME": "Triplicane",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638005",
+        "LGD_VIL": "634005",
+        "POPULATION": 6848,
+        "HABITATIONS": 6,
+        "AREA_SQKM": 9.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.28006805419923,
+              12.954034864902496
+            ],
+            [
+              80.30460601806641,
+              12.954034864902496
+            ],
+            [
+              80.30460601806641,
+              12.994994342327118
+            ],
+            [
+              80.28006805419923,
+              12.994994342327118
+            ],
+            [
+              80.28006805419923,
+              12.954034864902496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 6,
+        "VILLAGE_NAME": "Guindy",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638006",
+        "LGD_VIL": "634006",
+        "POPULATION": 7685,
+        "HABITATIONS": 7,
+        "AREA_SQKM": 11.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.17101043701177,
+              12.999545395374298
+            ],
+            [
+              80.19554840087895,
+              12.999545395374298
+            ],
+            [
+              80.19554840087895,
+              13.04050487279892
+            ],
+            [
+              80.17101043701177,
+              13.04050487279892
+            ],
+            [
+              80.17101043701177,
+              12.999545395374298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 7,
+        "VILLAGE_NAME": "Velachery",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638007",
+        "LGD_VIL": "634007",
+        "POPULATION": 8522,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 13.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.19827484130863,
+              12.999545395374298
+            ],
+            [
+              80.22281280517582,
+              12.999545395374298
+            ],
+            [
+              80.22281280517582,
+              13.04050487279892
+            ],
+            [
+              80.19827484130863,
+              13.04050487279892
+            ],
+            [
+              80.19827484130863,
+              12.999545395374298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 8,
+        "VILLAGE_NAME": "Anna Nagar",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638008",
+        "LGD_VIL": "634008",
+        "POPULATION": 9359,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.2255392456055,
+              12.999545395374298
+            ],
+            [
+              80.25007720947268,
+              12.999545395374298
+            ],
+            [
+              80.25007720947268,
+              13.04050487279892
+            ],
+            [
+              80.2255392456055,
+              13.04050487279892
+            ],
+            [
+              80.2255392456055,
+              12.999545395374298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 9,
+        "VILLAGE_NAME": "Alandur",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638009",
+        "LGD_VIL": "634009",
+        "POPULATION": 10196,
+        "HABITATIONS": 4,
+        "AREA_SQKM": 4.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.25280364990236,
+              12.999545395374298
+            ],
+            [
+              80.27734161376955,
+              12.999545395374298
+            ],
+            [
+              80.27734161376955,
+              13.04050487279892
+            ],
+            [
+              80.25280364990236,
+              13.04050487279892
+            ],
+            [
+              80.25280364990236,
+              12.999545395374298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 10,
+        "VILLAGE_NAME": "Sholinganallur",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638010",
+        "LGD_VIL": "634010",
+        "POPULATION": 11033,
+        "HABITATIONS": 5,
+        "AREA_SQKM": 6.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.28006805419923,
+              12.999545395374298
+            ],
+            [
+              80.30460601806641,
+              12.999545395374298
+            ],
+            [
+              80.30460601806641,
+              13.04050487279892
+            ],
+            [
+              80.28006805419923,
+              13.04050487279892
+            ],
+            [
+              80.28006805419923,
+              12.999545395374298
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 11,
+        "VILLAGE_NAME": "Ambattur",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638011",
+        "LGD_VIL": "634011",
+        "POPULATION": 11870,
+        "HABITATIONS": 6,
+        "AREA_SQKM": 7.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.17101043701177,
+              13.0450559258461
+            ],
+            [
+              80.19554840087895,
+              13.0450559258461
+            ],
+            [
+              80.19554840087895,
+              13.086015403270721
+            ],
+            [
+              80.17101043701177,
+              13.086015403270721
+            ],
+            [
+              80.17101043701177,
+              13.0450559258461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 12,
+        "VILLAGE_NAME": "Perambur",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638012",
+        "LGD_VIL": "634012",
+        "POPULATION": 12707,
+        "HABITATIONS": 7,
+        "AREA_SQKM": 9.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.19827484130863,
+              13.0450559258461
+            ],
+            [
+              80.22281280517582,
+              13.0450559258461
+            ],
+            [
+              80.22281280517582,
+              13.086015403270721
+            ],
+            [
+              80.19827484130863,
+              13.086015403270721
+            ],
+            [
+              80.19827484130863,
+              13.0450559258461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 13,
+        "VILLAGE_NAME": "Kodambakkam",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638013",
+        "LGD_VIL": "634013",
+        "POPULATION": 13544,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 11.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.2255392456055,
+              13.0450559258461
+            ],
+            [
+              80.25007720947268,
+              13.0450559258461
+            ],
+            [
+              80.25007720947268,
+              13.086015403270721
+            ],
+            [
+              80.2255392456055,
+              13.086015403270721
+            ],
+            [
+              80.2255392456055,
+              13.0450559258461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 14,
+        "VILLAGE_NAME": "Madhavaram",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638014",
+        "LGD_VIL": "634014",
+        "POPULATION": 14381,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 13.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.25280364990236,
+              13.0450559258461
+            ],
+            [
+              80.27734161376955,
+              13.0450559258461
+            ],
+            [
+              80.27734161376955,
+              13.086015403270721
+            ],
+            [
+              80.25280364990236,
+              13.086015403270721
+            ],
+            [
+              80.25280364990236,
+              13.0450559258461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 15,
+        "VILLAGE_NAME": "Thiruvottiyur",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638015",
+        "LGD_VIL": "634015",
+        "POPULATION": 15218,
+        "HABITATIONS": 4,
+        "AREA_SQKM": 2.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.28006805419923,
+              13.0450559258461
+            ],
+            [
+              80.30460601806641,
+              13.0450559258461
+            ],
+            [
+              80.30460601806641,
+              13.086015403270721
+            ],
+            [
+              80.28006805419923,
+              13.086015403270721
+            ],
+            [
+              80.28006805419923,
+              13.0450559258461
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 16,
+        "VILLAGE_NAME": "Adyar",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638016",
+        "LGD_VIL": "634016",
+        "POPULATION": 16055,
+        "HABITATIONS": 5,
+        "AREA_SQKM": 4.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.17101043701177,
+              13.090566456317902
+            ],
+            [
+              80.19554840087895,
+              13.090566456317902
+            ],
+            [
+              80.19554840087895,
+              13.131525933742523
+            ],
+            [
+              80.17101043701177,
+              13.131525933742523
+            ],
+            [
+              80.17101043701177,
+              13.090566456317902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 17,
+        "VILLAGE_NAME": "Saidapet",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638017",
+        "LGD_VIL": "634017",
+        "POPULATION": 16892,
+        "HABITATIONS": 6,
+        "AREA_SQKM": 6.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.19827484130863,
+              13.090566456317902
+            ],
+            [
+              80.22281280517582,
+              13.090566456317902
+            ],
+            [
+              80.22281280517582,
+              13.131525933742523
+            ],
+            [
+              80.19827484130863,
+              13.131525933742523
+            ],
+            [
+              80.19827484130863,
+              13.090566456317902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 18,
+        "VILLAGE_NAME": "Kilpauk",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638018",
+        "LGD_VIL": "634018",
+        "POPULATION": 17729,
+        "HABITATIONS": 7,
+        "AREA_SQKM": 7.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.2255392456055,
+              13.090566456317902
+            ],
+            [
+              80.25007720947268,
+              13.090566456317902
+            ],
+            [
+              80.25007720947268,
+              13.131525933742523
+            ],
+            [
+              80.2255392456055,
+              13.131525933742523
+            ],
+            [
+              80.2255392456055,
+              13.090566456317902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 19,
+        "VILLAGE_NAME": "Aminjikarai",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638019",
+        "LGD_VIL": "634019",
+        "POPULATION": 18566,
+        "HABITATIONS": 2,
+        "AREA_SQKM": 9.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.25280364990236,
+              13.090566456317902
+            ],
+            [
+              80.27734161376955,
+              13.090566456317902
+            ],
+            [
+              80.27734161376955,
+              13.131525933742523
+            ],
+            [
+              80.25280364990236,
+              13.131525933742523
+            ],
+            [
+              80.25280364990236,
+              13.090566456317902
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "VILLAGE_ID": 20,
+        "VILLAGE_NAME": "Nungambakkam",
+        "DISTRICT_NAME": "Chennai",
+        "STATE_NAME": "Tamil Nadu",
+        "VILLAGE_CODE": "638020",
+        "LGD_VIL": "634020",
+        "POPULATION": 19403,
+        "HABITATIONS": 3,
+        "AREA_SQKM": 11.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.28006805419923,
+              13.090566456317902
+            ],
+            [
+              80.30460601806641,
+              13.090566456317902
+            ],
+            [
+              80.30460601806641,
+              13.131525933742523
+            ],
+            [
+              80.28006805419923,
+              13.131525933742523
+            ],
+            [
+              80.28006805419923,
+              13.090566456317902
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
